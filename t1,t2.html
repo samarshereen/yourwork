@@ -1,0 +1,91 @@
+<!--
+Name: samar
+Roll num: 2152017
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Records</title>
+</head>
+<body>
+    <h1 style= "color: navy;">Student Records</h1>
+    <h2 style=" color: darkblue;">Student Information Table</h2>
+
+    <table border="1" style="width: 90%; margin: auto; border-collapse: collapse; text-align: center; font-family: Arial, sans-serif;">
+        <thead>
+            <tr>
+                <th style="background-color: #b16c6c; color: rgb(227, 240, 171) padding: 10px;">Student ID</th>
+                <th style="background-color: #4CAF50; color: rgb(214, 178, 87); padding: 10px;">Name</th>
+                <th style="background-color: #4CAF50; color: rgb(226, 240, 171); padding: 10px;">Age</th>
+                <th style="background-color: #8cb78d; color: rgb(241, 235, 175); padding: 10px;">Gender</th>
+                <th style="background-color: #4CAF50; color: rgb(43, 65, 99) padding: 10px;">Marks</th>
+                <th style="background-color: #4CAF50; color:rgb(227, 240, 171) padding: 10px;">City</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="padding: 8px;">001</td>
+                <td style="padding: 8px;">Shagufta Begum</td>
+                <td style="padding: 8px;">20</td>
+                <td style="padding: 8px;">Female</td>
+                <td style="padding: 8px;">85</td>
+                <td style="padding: 8px;">Daghbehsud</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px;">002</td>
+                <td style="padding: 8px;">Maliha Asif</td>
+                <td style="padding: 8px;">22</td>
+                <td style="padding: 8px;">Female</td>
+                <td style="padding: 8px;">90</td>
+                <td style="padding: 8px;">Los Angeles</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px;">003</td>
+                <td style="padding: 8px;">Faiqa Khan</td>
+                <td style="padding: 8px;">21</td>
+                <td style="padding: 8px;">Female</td>
+                <td style="padding: 8px;">88</td>
+                <td style="padding: 8px;">Chicago</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px;">004</td>
+                <td style="padding: 8px;">shakheela</td>
+                <td style="padding: 8px;">23</td>
+                <td style="padding: 8px;">Female</td>
+                <td style="padding: 8px;">92</td>
+                <td style="padding: 8px;">San Francisco</td>
+            </tr>
+            <tr>
+                <td style="padding: 8px;">005</td>
+                <td style="padding: 8px;">Alice Brown</td>
+                <td style="padding: 8px;">23</td>
+                <td style="padding: 8px;">Female</td>
+                <td style="padding: 8px;">92</td>
+                <td style="padding: 8px;">San Francisco</td>
+            </tr>
+        </tbody>
+    </table>
+
+     <div style="margin-top: 20px; text-align: center;">
+        <button onclick="showStudentInfo()">Show Student Info</button>
+        <button onclick="showLabInfo()">Show Lab Info</button>
+        <button onclick="showCustomAlert()">Show Custom Alert</button>
+    </div>
+
+
+    <script>
+        function showStudentInfo() {
+            console.log("Displaying student information...");
+            window.alert("This webpage displays student records in an HTML table.");
+        }
+
+        function showLabInfo() {
+            console.log("Displaying lab information...");
+            window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+        }
+
+    </script>
+</body>
+</html>
